@@ -1,0 +1,6 @@
+{
+  "name": "Scrapyard Dusk",
+  "description": "A 3D first-person Three.js shooter set in a sunset vehicle yard where you defend against waves of hostile robot drones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
